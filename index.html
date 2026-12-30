@@ -61,7 +61,7 @@ header{position:absolute;top:28em;left:17em;right:17em;justify-content:space-bet
 .moment{position:absolute;top:674em;left:50%;transform:translateX(-50%);width:236em;height:116em}
 .bloom{bottom:auto;top:0}
 .bloom b{font-size:27em;text-indent:.32em;letter-spacing:.09em}
-.replay{font:900 18em/1.2 var(--song);position:absolute;z-index:1;bottom:0;left:50%;transform:translateX(-50%);width:9.7em;height:2.8em;gap:.32em;letter-spacing:.1em;color:#fff7c3;text-shadow:var(--silk);filter:drop-shadow(0 4px 4px #001d1399)}
+.replay{font:900 18em/1.2 var(--song);position:relative;z-index:1;width:9.7em;height:2.8em;gap:.32em;letter-spacing:.1em;color:#fff7c3;text-shadow:var(--silk);filter:drop-shadow(0 4px 4px #001d1399)}
 .replay .ico{font-size:1.1em;color:#ffe798}
 
 
@@ -107,12 +107,12 @@ header{top:calc(20em + env(safe-area-inset-top)/2);height:46em;z-index:5}
 .wide .shortcuts{top:73%;gap:13em}
 .wide .notice{top:95.6%;left:66.6%}
 .wide #home:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 34% 67% at 18% 48%,#031b1e92,transparent 98%)}
-.moment{top:84%;height:118em;transform:translate(-50%,-50%);width:308em}
+.moment{top:84%;height:118em;transform:translate(-50%,-50%);width:308em;display:grid;grid-template-columns:auto 1fr auto;grid-template-rows:1fr auto;align-items:center;justify-items:center}
 .bloom{top:0;bottom:auto}.bloom b{font-size:25em;letter-spacing:.084em;text-indent:.084em;white-space:nowrap}
 .bloom .fil{width:25em}
-.moment .prev,.moment .next{position:absolute;bottom:6em;left:0}
-.moment .next{right:0;left:auto}
-.moment .replay{bottom:0}
+.moment .prev{grid-area:2/1}
+.moment .replay{grid-area:2/2}
+.moment .next{grid-area:2/3}
 .medallion{position:absolute;top:calc(28em + env(safe-area-inset-top)/2);left:50%;transform:translateX(-50%);border-radius:34em;background:linear-gradient(135deg,#0e6257dd,#032f32eb);box-shadow:0 0 0 1em #ffda83,0 2em 0 1.5em #52261488;padding:7em 15em;display:flex;gap:6em;align-items:center}
 .medallion b{font:900 16em/1.2 var(--song);text-shadow:0 .1em .2em #051813}
 .medallion svg{font-size:16em;color:#ffd569}
@@ -153,7 +153,6 @@ header{top:calc(20em + env(safe-area-inset-top)/2);height:46em;z-index:5}
 
 #closeup .moment:before{content:"";position:absolute;inset:-25em -38em 54em;background:radial-gradient(ellipse,rgba(4,30,28,.72) 2%,transparent 68%);pointer-events:none}
 #closeup .bloom b{font-size:24em}
-#closeup .moment .replay{bottom:-1em}
 
 .pin{position:absolute;transform:translate(-50%,-50%);display:grid;place-items:center;border-radius:50%;width:1.36em;height:1.36em;font:900 15px/1 var(--sans);color:#fffadc;box-shadow:0 .05em 0 .073em #ffebad,0 .19em 0 .08em #542a16,0 .15em .3em #401f14bb,inset 0 .13em .16em #ffed9f5c;text-shadow:0 .106em .15em #2d1819}
 .pin.red{background:linear-gradient(#f84925,#ac190e)}
